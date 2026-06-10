@@ -1,0 +1,75 @@
+# ===================
+# IntelliJ IDEA
+# ===================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ===================
+# Maven
+# ===================
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# ===================
+# Spring Boot
+# ===================
+*.log
+*.log.*
+*.pid
+
+# ===================
+# 数据库文件（H2）
+# ===================
+*.mv.db
+*.trace.db
+
+# ===================
+# Java
+# ===================
+*.class
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+
+# ===================
+# Node.js / 前端资源
+# ===================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+.pnp
+.pnp.js
+
+# ===================
+# OS 系统文件
+# ===================
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# ===================
+# 其他
+# ===================
+*.swp
+*.swo
+*~
+.ssh/
+.vscode/
